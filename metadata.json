@@ -1,0 +1,6 @@
+{
+  "name": "Shiva Art Studio App",
+  "description": "Premium Wedding Photography & Cinematography Studio",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

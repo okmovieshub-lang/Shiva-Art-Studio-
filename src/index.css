@@ -1,0 +1,21 @@
+@import "tailwindcss";
+
+@theme {
+  --color-gold: #C9A227;
+  --color-rose: #D4A373;
+  --color-cream: #FFF8F1;
+  --color-charcoal: #222222;
+  
+  --font-display: 'Playfair Display', serif;
+  --font-body: 'Plus Jakarta Sans', sans-serif;
+}
+
+@layer utilities {
+  .glass {
+    @apply bg-white/70 backdrop-blur-md border border-white/20 shadow-xl;
+  }
+}
+
+html {
+  scroll-behavior: smooth;
+}
